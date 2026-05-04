@@ -1,0 +1,23 @@
+body{
+    color: aliceblue;
+    background-color: turquoise;
+    font-family: cursive;
+}
+p{
+    color: teal;
+}
+li{
+    font-size:  40px;
+}
+.destaque{
+    color: violet;
+    font-weight: bold;
+}
+.texto{
+    color: tomato;
+    font-size: larger;
+}
+#principal{
+    color: antiquewhite;
+    font-size: 100px;
+}
